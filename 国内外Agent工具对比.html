@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>国内外主流 AI Agent 工具对比（2026.8）</title>
+<style>
+  :root{
+    --bg:#f5f7fa; --card:#ffffff; --ink:#1f2933; --sub:#52606d;
+    --line:#e4e7eb; --accent:#008C45; --accent2:#00A862;
+    --cn:#008C45; --us:#2563eb; --open:#f59e0b; --warn:#b91c1c;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.6;}
+  .wrap{max-width:1180px;margin:0 auto;padding:32px 24px 64px;}
+  h1{font-size:30px;margin:0 0 6px;color:var(--accent);}
+  .meta{color:var(--sub);font-size:13px;margin-bottom:28px;}
+  .lead{background:var(--card);border:1px solid var(--line);border-radius:14px;
+        padding:20px 22px;margin-bottom:26px;font-size:15px;}
+  .lead b{color:var(--accent2);}
+  .cat{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 28px;}
+  .cat .c{flex:1;min-width:220px;background:var(--card);border:1px solid var(--line);
+          border-radius:12px;padding:16px 18px;}
+  .cat .c h3{margin:0 0 6px;font-size:16px;}
+  .cat .c p{margin:0;font-size:13px;color:var(--sub);}
+  .tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;
+       margin-right:4px;color:#fff;vertical-align:middle;}
+  .tag.cn{background:var(--cn);} .tag.us{background:var(--us);}
+  .tag.open{background:var(--open);} .tag.close{background:#94a3b8;}
+  table{width:100%;border-collapse:collapse;background:var(--card);
+        border:1px solid var(--line);border-radius:12px;overflow:hidden;
+        font-size:13px;margin-bottom:30px;}
+  th,td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+  th{background:#eef4ef;color:var(--accent);font-weight:700;}
+  tr:last-child td{border-bottom:none;}
+  td .pill{font-size:11px;padding:1px 7px;border-radius:6px;background:#eef4ef;color:var(--accent);}
+  .yes{color:var(--accent);font-weight:700;} .no{color:var(--warn);}
+  .section-title{font-size:21px;color:var(--ink);margin:34px 0 14px;
+                 border-left:5px solid var(--accent);padding-left:12px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;}
+  .card h4{margin:0 0 4px;font-size:15px;}
+  .card .v{font-size:12px;color:var(--sub);margin-bottom:8px;}
+  .card ul{margin:0;padding-left:18px;font-size:13px;color:var(--ink);}
+  .pick{background:var(--card);border:1px solid var(--line);border-radius:12px;
+        padding:18px 20px;margin-bottom:24px;}
+  .pick h4{margin:0 0 8px;color:var(--accent2);}
+  .pick li{margin:6px 0;font-size:14px;}
+  .foot{color:var(--sub);font-size:12px;margin-top:30px;border-top:1px dashed var(--line);padding-top:16px;}
+  .note{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;
+        border-radius:10px;padding:12px 16px;font-size:13px;margin-bottom:26px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>国内外主流 AI Agent 工具对比</h1>
+  <div class="meta">整理时间：2026 年 8 月 · 版本迭代快，具体以各家官网为准 · 数据来自公开评测与官网</div>
+
+  <div class="lead">
+    <b>先分清三类产品，别比错对象：</b>很多人把下面三件事混为一谈，结果"拿发动机当整车开"。
+    <br>① <b>编程 Agent / AI IDE</b>：把模型装进 IDE/终端，能读仓库、跑命令、改文件、提 PR（Claude Code、Codex、Trae、通义灵码）。
+    <br>② <b>Agent 搭建平台</b>：低代码搭你自己的智能体/工作流，不一定写业务代码（扣子 Coze、百炼、Dify）。
+    <br>③ <b>桌面智能体工作台</b>：直接操作本地文件、跨端调度、多 Agent 协作，偏"职场+通用"（WorkBuddy、Manus）。
+    <br>同一家公司常多条线并行（腾讯：混元+腾讯云代码助手+WorkBuddy；阿里：Qwen+通义灵码+百炼；字节：豆包+Trae+扣子）。
+  </div>
+
+  <div class="note">
+    ⚠️ 说明：你正在使用的 "WorkBuddy" 工作台，与腾讯出品的桌面智能体工作台同名同形态——下方对比表中 "WorkBuddy" 指后者（腾讯桌面智能体工作台），和你当前所用的工作台是同一类产品定位。
+  </,div>
+
+  <div class="cat">
+    <div class="c"><h3>🔧 编程 Agent / AI IDE</h3><p>写代码、改文件、提 PR，工程深度最强的品类</p></div>
+    <div class="c"><h3>🏗️ Agent 搭建平台</h3><p>低代码搭你自己的助手/工作流，不一定写业务代码</p></div>
+    <div class="c"><h3>🖥️ 桌面智能体工作台</h3><p>操作本地文件、跨端调度、多 Agent 协作的通用中枢</p></div>
+  </div>
+
+  <div class="section-title">一、核心对比表</div>
+  <table>
+    <thead>
+      <tr><th>产品</th><th>厂商 / 国籍</th><th>品类</th><th>形态</th><th>开源</th><th>核心模型</th><th>本地文件</th><th>关键差异化</th><th>适合谁</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><b>Claude Code</b></td><td><span class="tag us">美</span>Anthropic</td><td>编程 Agent</td><td>终端 CLI</td><td><span class="tag close">闭源</span></td><td>Claude Opus/Sonnet</td><td><span class="yes">✅本地优先</span></td><td>1M 上下文、Plan Mode、17 Hook、复杂重构最强</td><td>资深工程师、复杂仓库</td></tr>
+      <tr><td><b>OpenAI Codex</b></td><td><span class="tag us">美</span>OpenAI</td><td>编程 Agent</td><td>云端+CLI</td><td><span class="tag open">CLI开源</span></td><td>GPT-5.x-Codex</td><td>⚠️ 云端沙箱</td><td>多 Agent 并行、异步派活、OS 级沙箱</td><td>自动化重度、并行任务</td></tr>
+      <tr><td><b>OpenCode</b></td><td><span class="tag open">开源</span>社区</td><td>编程 Agent</td><td>终端/桌面/IDE</td><td><span class="tag open">MIT开源</span></td><td>75+ 模型任意切</td><td><span class="yes">✅本地优先</span></td><td>模型中立、隐私优先、不存代码</td><td>开源党、多模型、隐私敏感</td></tr>
+      <tr><td><b>Cursor</b></td><td><span class="tag us">美</span>Anysphere</td><td>AI IDE</td><td>原生 IDE</td><td><span class="tag close">闭源</span></td><td>多模型</td><td><span class="yes">✅</span></td><td>Tab 补全 + Agent 模式最丝滑</td><td>AI 编程主力副驾</td></tr>
+      <tr><td><b>GitHub Copilot</b></td><td><span class="tag us">美</span>微软</td><td>编程 Agent</e><td>IDE 插件</td><td><span class="tag close">闭源</span></td><td>GPT/自研</td><td><span class="yes">✅</span></td><td>生态成熟、企业权限集成</td><td>大团队默认选项</td></tr>
+      <tr><td><b>Trae</b></td><td><span class="tag cn">中</span>字节</td><td>AI IDE</td><td>桌面 IDE</td><td><span class="tag close">闭源</span></td><td>豆包/DeepSeek/GPT</td><td><span class="yes">✅项目内</span></td><td>中文友好、国内免费、SOLO 全自动生成</td><td>学生/独立开发/中文</td></tr>
+      <tr><td><b>通义灵码 / Qoder</b></td><td><span class="tag cn">中</span>阿里</td><td>编程 Agent</td><td>IDE/CLI/云</td><td><span class="tag close">闭源</span></td><td>Qwen-Coder</td><td><span class="yes">✅</span></td><td>免费社区版、RepoWiki、国产生态最完整</td><td>国内开发者、云原生</td></tr>
+      <tr><td><b>文心快码</b></td><td><span class="tag cn">中</span>百度</td><td>AI IDE</td><td>IDE</td><td><span class="tag close">闭源</span></td><td>文心</td><td><span class="yes">✅</span></td><td>企业合规/私有化、遗留系统重构</td><td>金融/政务央企</td></tr>
+      <tr><td><b>扣子 Coze</b></td><td><span class="tag cn">中</span>字节</td><td>Agent 平台</td><td>云端低代码</td><td><span class="tag close">闭源</span></td><td>豆包/Kimi/GLM</td><td><span class="no">❌云端</span></td><td>零代码搭 Bot、365+ 技能包、多渠道发布</td><td>非技术/运营搭助手</td></tr>
+      <tr><td><b>百炼</b></td><td><span class="tag cn">中</span>阿里</td><td>Agent 平台</td><td>云端</td><td><span class="tag close">闭源</span></td><td>Qwen 为主</td><td><span class="no">❌云端</span></td><td>Agentic 模型推理平台、弹性/成本/效果三难</td><td>企业级 Agent 部署</td></tr>
+      <tr><td><b>WorkBuddy</b></td><td><span class="tag cn">中</span>腾讯</td><td>桌面工作台</td><td>桌面 App</td><td><span class="tag close">闭源</span></td><td>混元/DeepSeek/GLM/Kimi 等</td><td><span class="yes">✅全域访问</span></td><td>本地文件整理/生成 Office、手机远程发令 PC 执行、多 Agent 协作</td><td>职场+开发通用中枢</td></tr>
+      <tr><td><b>Manus</b></td><td><span class="tag cn">中</span>初创</td><td>通用 Agent</td><td>云端虚拟机</td><td><span class="tag close">闭源</span></td><td>多模型</td><td>⚠️ 虚拟环境</td><td>内置 Ubuntu，像人一样操作浏览器/跑代码</td><td>丢任务自动跑完的自动化</td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-title">二、一眼可见的结论</div>
+  <div class="grid">
+    <div class="card"><h4>① 国内工具最大优势</h4><div class="v">免费 + 本地直连 + 中文</div>
+      <ul><li>Trae、通义灵码个人版基本免费，无网络墙</li><li>海外普遍订阅制（$20 起，重度 $200/月）</li></ul></div>
+    <div class="card"><h4>② 国外编程 Agent 工程最深</h4><div class="v">Claude Code / Codex 当前天花板</div>
+      <ul><li>Claude Code：重构、代码理解、长上下文</li><li>Codex：并行异步、云端派活</li><li>国产在"中文、合规私有化"反超</li></ul></div>
+    <div class="card"><h4>③ 开源只有 OpenCode 跑出来</h4><div class="v">模型中立 + 隐私优先</div>
+      <ul><li>MIT 开源、75+ 模型任意切</li><li>不存代码，隐私敏感环境可用</li><li>其余大多是闭源</li></ul></div>
+    <div class="card"><h4>④ WorkBuddy 独特定位</h4><div class="v">不是纯 IDE，是通用工作台</div>
+      <ul><li>桌面级、操作本地文件、跨端调度</li><li>多 Agent 团队协作</li><li>和 Manus/扣子/Claude Code 不同维度</li></ul></div>
+    <div class="card"><h4>⑤ Agent 平台 ≠ 编程 IDE</h4><div class="v">别混</div>
+      <ul><li>Coze/百炼/Dify：造车工厂，搭你自己的助手</li><li>Claude Code/Trae：整车+司机，写代码</li></ul></div>
+    <div class="card"><h4>⑥ 选型真相</h4><div class="v">没有最好，只有最合适</div>
+      <ul><li>Agent 当副驾、大模型当引擎</li><li>按场景切换组合才是务实玩法</li></ul></div>
+  </div>
+
+  <div class="section-title">三、场景化选型建议</div>
+  <div class="pick">
+    <h4>🎓 学生 / 独立开发 / 预算紧</h4>
+    <ul><li>Trae、通义灵码（免费版）、DeepSeek 顶上</li></ul>
+    <h4>🔧 复杂重构、代码质量优先</h4>
+    <ul><li>Claude Code + Claude Opus</li></ul>
+    <h4>🏢 国内企业、要合规 / 私有化</h4>
+    <ul><li>文心快码、通义灵码企业版、腾讯云代码助手</li></ul>
+    <h4>☁️ 云原生、并行多任务</h4>
+    <ul><li>OpenAI Codex、Amazon Q（AWS 栈）</li></ul>
+    <h4>📋 重视设计文档、少返工</h4>
+    <ul><li>Amazon Kiro（规范驱动）</li></ul>
+    <h4>🤖 派活做端到端交付</h4>
+    <ul><li>Devin、Jules（异步）</li></ul>
+    <h4>🛠️ 搭自己的智能体 / 工作流</h4>
+    <ul><li>扣子 Coze、Dify（非写码 IDE）</li></ul>
+    <h4>🔒 自建 / 数据安全</h4>
+    <ul><li>DeepSeek + Qwen/GLM 开源 + 自托管 Agent（OpenHands / OpenCode / Aider）</li></ul>
+    <h4>🖥️ 职场通用、跨端操作本地文件</h4>
+    <ul><li>WorkBuddy（腾讯桌面智能体工作台）</li></ul>
+  </div>
+
+  <div class="foot">
+    数据来源：2026 年公开评测（SWE-bench、Terminal-Bench）、各家官网与产品文档、第三方横评报告。
+    价格与特性随版本快速迭代，本文档为 2026 年 8 月快照，落地前请以官网最新信息为准。
+    本对比呼应"新型电力系统建设十五五规划"PPT 框架中趋势 08（Agentic AI 规模化部署，工作流重构取代工具叠加）——Agent 工具生态的繁荣，正是该趋势的微观注脚。
+  </div>
+</div>
+</body>
+</html>

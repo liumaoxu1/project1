@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>中国 vs 美国 AI 算力成本对比</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "微软雅黑", "Microsoft YaHei", sans-serif;
+    background: #f3f9f6;
+    display: flex; justify-content: center; align-items: center;
+    min-height: 100vh; padding: 24px;
+  }
+  /* 16:9 单页，对应 PPT 13.333" x 7.5" */
+  .page {
+    width: 1333px; height: 750px;
+    background: #ffffff;
+    position: relative;
+    box-shadow: 0 8px 40px rgba(0,140,69,.18);
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  /* 顶部品牌条 */
+  .topbar {
+    height: 96px; background: #008C45;
+    display: flex; align-items: center; padding: 0 48px;
+    position: relative;
+  }
+  .logo {
+    width: 52px; height: 52px; border-radius: 50%;
+    background: #fff; color: #008C45;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; font-weight: 800; margin-right: 18px;
+  }
+  .titles { color: #fff; }
+  .titles h1 { font-size: 28px; font-weight: 800; letter-spacing: 1px; }
+  .titles .sub { font-size: 13px; opacity: .85; margin-top: 4px; letter-spacing: 2px; }
+  .topbar .tag {
+    position: absolute; right: 48px; top: 50%; transform: translateY(-50%);
+    background: rgba(255,255,255,.15); color: #fff;
+    padding: 8px 16px; border-radius: 4px; font-size: 14px; font-weight: 700;
+  }
+  /* 核心论点条 */
+  .thesis {
+    margin: 22px 48px 0; padding: 14px 22px;
+    background: #E8F4EE; border-left: 6px solid #00A862;
+    color: #222624; font-size: 16px; line-height: 1.5;
+  }
+  .thesis b { color: #008C45; }
+  /* 表格区 */
+  .tablewrap { margin: 18px 48px 0; flex: 1; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  thead th {
+    background: #008C45; color: #fff; font-weight: 700;
+    padding: 11px 14px; text-align: center; font-size: 15px;
+  }
+  thead th:first-child { text-align: left; width: 26%; }
+  tbody td { padding: 11px 14px; border-bottom: 1px solid #D4E4DC; color: #222624; }
+  tbody td:first-child { font-weight: 700; color: #222624; }
+  tbody td.cn { background: #E8F4EE; text-align: center; font-weight: 700; color: #006837; }
+  tbody td.us { background: #F4F6F5; text-align: center; color: #5A5F5C; }
+  tbody td.eff { text-align: center; color: #222624; font-size: 13.5px; }
+  .arrow { color: #00A862; font-weight: 800; }
+  tbody tr:hover td { background: #f0faf4; }
+  tbody tr:hover td.cn { background: #d9f0e3; }
+  /* 底部 */
+  .footer {
+    margin: 16px 48px 22px; display: flex; gap: 16px; align-items: stretch;
+  }
+  .chain {
+    flex: 1; background: #f3f9f6; border: 1px solid #D4E4DC;
+    border-radius: 6px; padding: 12px 16px;
+  }
+  .chain h3 { font-size: 13px; color: #008C45; margin-bottom: 8px; }
+  .chain .flow { font-size: 12.5px; color: #222624; line-height: 1.9; }
+  .chain .flow .step { background: #008C45; color: #fff; padding: 2px 8px; border-radius: 3px; font-weight: 700; }
+  .note {
+    flex: 1; background: #F4F6F5; border: 1px solid #D4D9D6;
+    border-radius: 6px; padding: 12px 16px; font-size: 11.5px; color: #5A5F5C; line-height: 1.7;
+  }
+  .note b { color: #222624; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div class="logo">SG</div>
+    <div class="titles">
+      <h1>中国 vs 美国 · AI 算力成本对比</h1>
+      <div class="sub">论证：低电价 + 高能效 → 低成本 Token → 国产模型持久竞争力</div>
+    </div>
+    <div class="tag">趋势 01 · 能源约束</div>
+  </div>
+
+  <div class="thesis">
+    <b>核心论点：</b>中国拥有「稳定低价电力 + 特高压调度 + 西部绿电富集区」的系统优势，叠加更高的数据中心能效（PUE），
+    使单位算力的电力成本显著低于美国；这一成本差最终传导到模型 API 定价，构成国产大模型在全球价格战中的持久竞争力。
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th>对比维度</th>
+          <th>🇨🇳 中国</th>
+          <th>🇺🇸 美国</th>
+          <th>对成本 / 竞争力的影响</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>工业电价（全国均价）</td>
+          <td class="cn">0.58 – 0.61 元/度</td>
+          <td class="us">0.50 – 0.80 元/度</td>
+          <td class="eff">名义接近，但中国价格曲线更平稳</td>
+        </tr>
+        <tr>
+          <td>西部绿电算力区电价</td>
+          <td class="cn">0.30 – 0.40 元/度</td>
+          <td class="us">北弗吉尼亚红利终结，<br>机柜租金 2 年涨 40–60%</td>
+          <td class="eff"><span class="arrow">↓</span> 中国结构性低电价区优势明显</td>
+        </tr>
+        <tr>
+          <td>典型 AIDC 能效 PUE</td>
+          <td class="cn">1.17 – 1.20</td>
+          <td class="us">1.30 – 1.50</td>
+          <td class="eff"><span class="arrow">↑</span> 同等电力下中国算力产出高 10–20%</td>
+        </tr>
+        <tr>
+          <td>综合单位算力电力成本</td>
+          <td class="cn">低（低电价 × 高 PUE 效率）</td>
+          <td class="us">高</td>
+          <td class="eff"><span class="arrow">↓</span> 直接拉低 Token 生产成本</td>
+        </tr>
+        <tr>
+          <td>单百万 Token 电费<span style="font-weight:400;color:#5A5F5C;">（测算）</span></td>
+          <td class="cn">约 0.03 – 0.12 元</td>
+          <td class="us">约 0.10 – 0.30 元</td>
+          <td class="eff"><span class="arrow">↓</span> 低 30–50%</td>
+        </tr>
+        <tr>
+          <td>主流模型 API 定价<span style="font-weight:400;color:#5A5F5C;">（同等能力）</span></td>
+          <td class="cn">显著更低<br>（约为美国头部模型 1/10 或更少）</td>
+          <td class="us">高（基准价）</td>
+          <td class="eff"><span class="arrow">↓</span> 价格战持久优势</td>
+        </tr>
+        <tr>
+          <td>产能扩张（并网周期）</td>
+          <td class="cn">电网承接强，西部快速上量</td>
+          <td class="us">典型算力项目并网平均约 8 年</td>
+          <td class="eff"><span class="arrow">↑</span> 中国产能扩张速度更快</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footer">
+    <div class="chain">
+      <h3>论证逻辑链</h3>
+      <div class="flow">
+        <span class="step">低电价</span> + <span class="step">低 PUE</span>
+        → <span class="step">单位算力电力成本低</span>
+        → <span class="step">单 Token 电费低</span>
+        → <span class="step">API 定价低</span>
+        → <span class="step">国产模型竞争力</span>
+        → <span class="step">Token 出海</span>
+      </div>
+    </div>
+    <div class="note">
+      <b>数据性质说明：</b><br>
+      • <b>硬核实</b>：贵安电价 0.35、西部 0.30–0.40 元/度；中国工业均价 0.58–0.61、美国 0.50–0.80 元/度；中国 AIDC PUE 1.17–1.20、美国 1.30–1.50（均经公开资料核实）。<br>
+      • <b>公认事实</b>：国产模型 API 定价显著低于美国头部模型（2025 年起价格战已确立）。<br>
+      • <b>测算值</b>：「单百万 Token 电费」为基于电价与 PUE 的推算区间，仅作量级示意，引用时建议标注来源口径。
+    </div>
+  </div>
+</div>
+</body>
+</html>

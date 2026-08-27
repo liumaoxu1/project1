@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>AI 办公三强对比 · WorkBuddy vs 豆包工作 vs 千问办公</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #f0f2f5;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    color: #1f2329;
+    padding: 28px;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .header {
+    background: linear-gradient(90deg, #008C45, #00A862);
+    color: #fff;
+    padding: 22px 28px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+  }
+  .header h1 { font-size: 26px; font-weight: 700; }
+  .header p { font-size: 13px; opacity: .92; margin-top: 6px; }
+  .section { background: #fff; border-radius: 10px; padding: 20px 24px; margin-bottom: 16px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+  .section h2 { font-size: 18px; color: #008C45; margin-bottom: 12px; border-left: 4px solid #008C45; padding-left: 10px; }
+  .timeline { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+  .tl-card { background: #f7fbf9; border: 1px solid #c8e6d5; border-radius: 8px; padding: 14px; }
+  .tl-card .brand { font-size: 16px; font-weight: 700; color: #006633; }
+  .tl-card .date { font-size: 11px; color: #888; margin-bottom: 8px; }
+  .tl-card ul { font-size: 12.5px; line-height: 1.6; padding-left: 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { border: 1px solid #dbece4; padding: 11px 12px; vertical-align: top; line-height: 1.5; }
+  th { background: #008C45; color: #fff; text-align: left; font-weight: 700; }
+  td.row-h { background: #e8f4ee; font-weight: 700; color: #006633; width: 150px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 4px; margin: 2px 3px 2px 0; }
+  .tag.green { background: #e8f4ee; color: #008C45; }
+  .tag.blue { background: #e6f0fb; color: #1677ff; }
+  .tag.red { background: #fde9e9; color: #c00000; }
+  .pro { color: #008C45; font-weight: 700; }
+  .con { color: #c00000; font-weight: 700; }
+  .note { font-size: 11px; color: #888; margin-top: 10px; }
+  .conclusion { background: #fff; border-radius: 10px; padding: 18px 24px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+  .conclusion h2 { color: #008C45; font-size: 18px; margin-bottom: 10px; }
+  .conclusion ul { font-size: 13.5px; line-height: 1.7; padding-left: 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <h1>AI 办公三强对比：WorkBuddy · 豆包工作 · 千问办公</h1>
+    <p>三者均诞生于 2026 年「AI 办公整合潮」——大厂从内部赛马转向统一入口。数据截至 2026-08-25，来源为公开报道与各官方文档。</p>
+  </div>
+
+  <!-- 1. 整合脉络 -->
+  <div class="section">
+    <h2>一、最近整合的产品线（谁把谁并进了同一个品牌）</h2>
+    <div class="timeline">
+      <div class="tl-card">
+        <div class="brand">🟢 WorkBuddy（腾讯）</div>
+        <div class="date">2026 年内持续整合 · 桌面智能体工作台</div>
+        <ul>
+          <li>本体：腾讯云 CodeBuddy 团队出品的<b>桌面 AI 智能体工作台</b></li>
+          <li>已接入：腾讯文档、ima 知识库、腾讯网盘、企微/QQ/飞书/钉钉连接器</li>
+          <li>生态引擎：<b>专家中心（140+ 专家）</b> + <b>SkillHub（7 万+ 技能）</b> + <b>MCP 连接器（30+ 工具）</b></li>
+          <li>延伸：微信支付「AI 专属卡」、鸿蒙电脑应用市场首发</li>
+        </ul>
+      </div>
+      <div class="tl-card">
+        <div class="brand">🔵 豆包工作（字节）</div>
+        <div class="date">2026-08-25 发布 · 统一 AI 办公品牌</div>
+        <ul>
+          <li>并入豆包体系：<b>飞书</b>（团队整合）、<b>TRAE</b>、<b>扣子 Coze</b></li>
+          <li>TRAE Work、扣子 → 与豆包工作场景能力整合；TRAE IDE/CLI 保留为编程产品线</li>
+          <li>入口：飞书内原豆包企业版升级为「豆包工作」</li>
+          <li>背景：飞书负责人谢欣向豆包负责人赵祺汇报</li>
+        </ul>
+      </div>
+      <div class="tl-card">
+        <div class="brand">🟠 千问办公（阿里）</div>
+        <div class="date">2026-07-27 内测 · 阿里云+钉钉主推</div>
+        <ul>
+          <li>三合一：<b>QoderWork</b>（桌面智能体）+ <b>MuleRun</b>（云端 Agent）+ <b>悟空</b>（企业级）整合</li>
+          <li>牵头：钉钉新任 CEO 陈宇森，定义为阿里云与钉钉「唯一主推 SaaS」</li>
+          <li>基座：Qwen3.8 大模型 + 钉钉 25 项能力 + 阿里云百炼 Token Plan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. 横向对比表 -->
+  <div class="section">
+    <h2>二、核心维度横向对比</h2>
+    <table>
+      <tr>
+        <th>维度</th>
+        <th>WorkBuddy（腾讯）</th>
+        <th>豆包工作（字节）</th>
+        <th>千问办公（阿里）</th>
+      </tr>
+      <tr>
+        <td class="row-h">定位</td>
+        <td>全场景职场 AI 智能体工作台（桌面优先 + 多端）</td>
+        <td>统一 AI 办公品牌，生产力 Agent（飞书深度绑定）</td>
+        <td>企业级 AI 原生办公 SaaS（钉钉深度绑定）</td>
+      </tr>
+      <tr>
+        <td class="row-h">模型底座</td>
+        <td>多模型自由切换：混元、DeepSeek、GLM、Kimi、MiniMax</td>
+        <td>豆包大模型（豆包月活 3.82 亿，AI 原生 App 第一）</td>
+        <td>Qwen3.8 旗舰，全栈多模态原生</td>
+      </tr>
+      <tr>
+        <td class="row-h">生态绑定</td>
+        <td>腾讯系（文档/网盘/企微/QQ）+ 通用 MCP 连接器</td>
+        <td><b>飞书</b>（权限/文档/日程/会议）最深，跨软件操作</td>
+        <td><b>钉钉</b>（群聊/待办/审批）+ 阿里云/百炼</td>
+      </tr>
+      <tr>
+        <td class="row-h">核心能力</td>
+        <td>
+          <span class="tag green">专家团 140+</span><span class="tag green">技能 7 万+</span>
+          <span class="tag blue">本地文件操作</span><span class="tag blue">手机远程控制</span>多端同步、自动化
+        </td>
+        <td>
+          <span class="tag green">工作伙伴/小队</span><span class="tag blue">指哪改哪协作编辑</span>
+          <span class="tag blue">视觉操作电脑</span><span class="tag blue">云电脑续跑</span>100+ 伙伴
+        </td>
+        <td>
+          <span class="tag green">钉钉 25 项能力</span><span class="tag blue">Office 原生生成</span>
+          <span class="tag blue">浏览器自动化</span><span class="tag blue">云端定时任务</span>错峰折扣
+        </td>
+      </tr>
+      <tr>
+        <td class="row-h">交付形态</td>
+        <td>文档/表格/PPT/视频/HTML/代码等文件；沙箱执行</td>
+        <td>PPT/Word/Excel/网页/报告；产出沉淀回飞书</td>
+        <td>PPT/Word/Excel/网页/报告/代码；钉内闭环</td>
+      </tr>
+      <tr>
+        <td class="row-h">计费</td>
+        <td>订阅 + Credits：标准 ¥70/月、高级 ¥140/月、旗舰 ¥700/月；企业版 ¥198/人/月</td>
+        <td>免费领 30 天订阅；长期计费未公布（对标行业）</td>
+        <td>个人/企业双档；夜间 22:00–08:00 错峰折扣</td>
+      </tr>
+      <tr>
+        <td class="row-h">成熟度</td>
+        <td>已上线（2026-03 公测转正）、版本迭代到 5.x</td>
+        <td>刚发布（2026-08-25），生态待验证</td>
+        <td>内测→扩张中（2026-07 内测）</td>
+      </tr>
+    </  table>
+    <div class="note">注：WorkBuddy 企业版 2026-05-15 由 78 → 198 元/人/月；豆包工作以飞书账号体系为入口，非飞书用户价值弱化；千问办公由钉钉陈宇森牵头，定义为阿里「唯一主推 SaaS」。</div>
+  </div>
+
+  <!-- 3. 优劣势 -->
+  <div class="section">
+    <h2>三、优势与劣势</h2>
+    <table>
+      <tr><th style="background:#006633">产品</th><th style="background:#008C45">优势</th><th style="background:#c00000">劣势 / 风险</th></tr>
+      <tr>
+        <td class="row-h">WorkBuddy</td>
+        <td>
+          <span class="pro">✓</span> 专家团 + 技能生态最丰富（140+专家 / 7万+技能），能力覆盖面最广<br>
+          <span class="pro">✓</span> 多模型自由切换，不被单一模型绑定<br>
+          <span class="pro">✓</span> 本地文件操作 + 跨通讯工具远程控制（企微/QQ/飞书/钉钉）<br>
+          <span class="pro">✓</span> 沙箱安全机制、开源技能兼容、鸿蒙首发
+        </td>
+        <td>
+          <span class="con">✗</span> 企业版涨价明显（涨幅 153.8%），成本敏感用户承压<br>
+          <span class="con">✗</span> 深度依赖腾讯系生态，跨云协同不如飞书/钉钉原生<br>
+          <span class="con">✗</span> 早期偏「工具箱」，统一工作流编排仍在完善
+        </td>
+      </tr>
+      <,tr>
+        <td class="row-h">豆包工作</td>
+        <td>
+          <span class="pro">✓</span> 飞书深度打通，天然继承企业上下文（聊天/文档/会议/日程）<br>
+          <span class="pro">✓</span> 流量入口最大（豆包 3.82 亿月活 AI 原生第一）<br>
+          <span class="pro">✓</span> 视觉操作电脑 + 云电脑续跑 + 手机远程，跨软件执行强<br>
+          <span class="pro">✓</span> 工作小队多 Agent 协作，已通过办公智能体双项认证
+        </td>
+        <td>
+          <span class="con">✗</span> 刚发布，实际稳定性与生态成熟度待验证<br>
+          <span class="con">✗</span> 深度绑定飞书，非飞书企业价值打折<br>
+          <span class="con">✗</span> TRAE IDE 仍独立，编程线与办公线边界待理清
+        </td>
+      </tr>
+      <tr>
+        <td class="row-h">千问办公</td>
+        <td>
+          <span class="pro">✓</span> 钉钉千万级企业组织 + 阿里云/百炼算力，组织壁垒最深<br>
+          <span class="pro">✓</span> 模型即底座（Qwen3.8 长上下文 + 多模态原生）<br>
+          <span class="pro">✓</span> 错峰算力 Night Plan 夜间折扣，批量任务省钱<br>
+          <span class="pro">✓</span> 三端一致（桌面/网页/钉钉），交付型 AI（非对话型）
+        </td>
+        <td>
+          <span class="con">✗</span> 内测扩张期，整合刚完成、执行稳定性待观察<br>
+          <span class="con">✗</span> 过度依赖钉钉，脱离阿里系价值减弱<br>
+          <span class="con">✗</span> 内部赛马转统一，长期路线仍可能调整
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- 4. 结论 -->
+  <div class="conclusion">
+    <h2>四、结论与选型建议</h2>
+    <ul>
+      <li><b>护城河差异</b>：WorkBuddy 拼「能力广度 + 多模型」，豆包拼「企业上下文（飞书）」，千问拼「组织关系（钉钉）+ 算力底座」——三家都不是纯模型竞赛，而是「入口 + 上下文 + 生态」的角力。</li>
+      <li><b>谁适合谁</b>：已有钉钉的组织 → 千问办公；已是飞书用户 → 豆包工作；要跨模型、跨工具、本地文件自由调度、且不想被单一生态锁死 → WorkBuddy。</li>
+      <li><b>共同趋势</b>：三者都从「对话问答」转向「任务执行 + 资产沉淀」，都在把分散产品线收拢成统一入口——这正是你 PPT 框架里「Agentic AI 规模化部署」的微观注脚。</li>
+      <li><b>未决风险</b>：三家计费与功能迭代极快，引用前请以官方最新信息为准；豆包/千问尚未完全成熟，份额与稳定性仍需 1–2 个季度验证。</li>
+    </ul>
+  </div>
+
+</div>
+</body>
+</html>

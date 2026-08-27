@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>AI 办公三强对比 · 单页</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background:#f0f2f5; font-family:"Microsoft YaHei","PingFang SC",sans-serif; display:flex; align-items:center; justify-content:center; min-height:100vh; }
+  .slide {
+    width:1280px; height:720px; background:#fff; padding:30px 34px 22px;
+    display:flex; flex-direction:column; box-shadow:0 8px 32px rgba(0,0,0,.12); position:relative; overflow:hidden;
+  }
+  .top-bar { position:absolute; top:0; left:0; right:0; height:6px; background:linear-gradient(90deg,#008C45,#00A862); }
+  .title { font-size:27px; font-weight:700; color:#c00000; margin-bottom:12px; }
+  .insights { display:flex; gap:10px; margin-bottom:14px; }
+  .insights-label { writing-mode:vertical-rl; text-align:center; font-size:13px; font-weight:700; color:#c00000; background:#fde9e9; border-left:3px solid #c00000; border-radius:4px; padding:6px; letter-spacing:2px; display:flex; align-items:center; justify-content:center; }
+  .insights-cards { flex:1; display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+  .ic { background:#f5f9f7; border:1px solid #c8e6d5; border-radius:6px; padding:9px 11px; display:flex; flex-direction:column; }
+  .ic .k { font-size:13px; font-weight:700; color:#008C45; margin-bottom:5px; }
+  .ic .v { font-size:12px; color:#333; line-height:1.4; }
+  .matrix { flex:1; display:grid; grid-template-columns:120px repeat(3,1fr); border:1px solid #b8d8c8; border-radius:6px; overflow:hidden; font-size:12px; }
+  .cell { border-right:1px solid #dbece4; border-bottom:1px solid #dbece4; padding:9px 11px; display:flex; flex-direction:column; justify-content:center; }
+  .cell:last-child { border-right:none; }
+  .header-cell { background:#008C45; color:#fff; align-items:center; text-align:center; font-weight:700; font-size:14px; }
+  .product-cell { align-items:center; text-align:center; padding:10px; }
+  .logo { width:52px; height:52px; border-radius:12px; display:flex; align-items:center; justify-content:center; margin-bottom:6px; font-size:20px; font-weight:800; color:#fff; }
+  .pname { font-size:16px; font-weight:700; color:#333; }
+  .pvendor { font-size:11px; color:#666; }
+  .row-label { background:#e8f4ee; color:#006633; font-weight:700; text-align:center; align-items:center; font-size:12px; }
+  .cnt { background:#fff; color:#333; line-height:1.5; }
+  .cnt b { color:#008C45; }
+  .pro { color:#008C45; font-weight:700; }
+  .con { color:#c00000; font-weight:700; }
+  .footer { margin-top:8px; font-size:10px; color:#888; text-align:right; }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="top-bar"></div>
+  <div class="title">AI 办公三强：WorkBuddy · 豆包工作 · 千问办公</div>
+
+  <div class="insights">
+    <div class="insights-label">关键研判</div>
+    <div class="insights-cards">
+      <div class="ic"><div class="k">统一入口</div><div class="v">2026 大厂从内部赛马转向<b>统一 AI 办公品牌</b></div></div>
+      <div class="ic"><div class="k">生态绑定</div><div class="v">拼的是<b>入口+上下文+生态</b>，非纯模型</div></div>
+      <div class="ic"><div class="k">能力跃迁</div><div class="v">从「对话问答」转向<b>任务执行+资产沉淀</b></div></div>
+      <div class="ic"><div class="k">计费分化</div><div class="v">订阅+积分 / 免费引流 / 错峰折扣并存</div></div>
+    </div>
+  </div>
+
+  <div class="matrix">
+    <div class="cell header-cell">对比维度</div>
+    <div class="cell header-cell product-cell"><div class="logo" style="background:#008C45;">WB</div><div class="pname">WorkBuddy</div><div class="pvendor">腾讯 / 桌面工作台</div></div>
+    <div class="cell header-cell product-cell"><div class="logo" style="background:#1677ff;">豆</div><div class="pname">豆包工作</div><div class="pvendor">字节 / 2026-08-25 发布</div></div>
+    <div class="cell header-cell product-cell"><div class="logo" style="background:#ff7a00;">千</div><div class="pname">千问办公</div><div class="pvendor">阿里 / 2026-07 内测</div></div>
+
+    <div class="cell row-label">整合产品线</div>
+    <div class="cell cnt">腾讯文档/ima/网盘 + <b>专家中心140+</b> + <b>SkillHub 7万+</b> + MCP 30+ 连接器</div>
+    <div class="cell cnt">飞书并入豆包；<b>TRAE、扣子</b>整合进场景；TRAE IDE 保留为编程线</div>
+    <div class="cell cnt"><b>QoderWork+MuleRun+悟空</b> 三合一；钉钉陈宇森牵头，唯一主推 SaaS</div>
+
+    <div class="cell row-label">模型底座</div>
+    <div class="cell cnt">多模型自由切换：混元/DeepSeek/GLM/Kimi/MiniMax</div>
+    <div class="cell cnt">豆包大模型（月活 3.82 亿，AI 原生 App 第一）</div>
+    <div class="cell cnt">Qwen3.8 旗舰，全栈多模态原生</div>
+
+    <div class="cell row-label">核心能力</div>
+    <div class="cell cnt"><b>专家团+技能最丰富</b>；本地文件操作；手机远程控制；多端同步</div>
+    <div class="cell cnt"><b>飞书上下文最深</b>；视觉操作电脑+云电脑续跑；工作小队协作</div>
+    <div class="cell cnt"><b>钉钉 25 项能力</b>；浏览器自动化；云端定时；夜间错峰折扣</div>
+
+    <div class="cell row-label">主要优势</div>
+    <div class="cell cnt"><span class="pro">✓</span> 能力广度、多模型、本地+跨通讯远程</div>
+    <div class="cell cnt"><span class="pro">✓</span> 飞书企业上下文、入口流量最大、跨软件执行</div>
+    <div class="cell cnt"><span class="pro">✓</span> 钉钉组织壁垒最深、模型即底座、错峰省钱</div>
+
+    <div class="cell row-label">主要风险</div>
+    <div class="cell cnt"><span class="con">✗</span> 企业版涨价明显；偏腾讯系</div>
+    <div class="cell cnt"><span class="con">✗</span> 刚发布待验证；非飞书用户价值弱</div>
+    <div class="cell cnt"><span class="con">✗</span> 偏早期；强绑钉钉；路线或调整</div>
+  </div>
+
+  <div class="footer">来源：公开报道与各官方文档，截至 2026-08-25 · 功能与计费迭代极快，引用前以官方最新为准</div>
+</div>
+</body>
+</html>
